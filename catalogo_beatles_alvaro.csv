@@ -1,0 +1,81 @@
+pista_id,titulo,artista,album,anio,etapa,duracion_seg,energia,bailabilidad,valencia,acusticidad,tempo_bpm,retencion_pct
+TB-01,Love Me Do,The Beatles,Please Please Me,1963,Beatlemanía (63-65),141,0.711,0.551,0.739,0.298,134.1,80.3
+TB-02,Twist and Shout,The Beatles,Please Please Me,1963,Beatlemanía (63-65),155,0.805,0.52,0.719,0.138,135.9,75.6
+TB-03,I Saw Her Standing There,The Beatles,Please Please Me,1963,Beatlemanía (63-65),174,0.788,0.485,0.673,0.206,133.6,80.8
+TB-04,Please Please Me,The Beatles,Please Please Me,1963,Beatlemanía (63-65),120,0.767,0.538,0.757,0.226,130.7,79.4
+TB-05,A Hard Day's Night,The Beatles,A Hard Day's Night,1964,Beatlemanía (63-65),154,0.85,0.549,0.727,0.086,147.6,81.4
+TB-06,Can't Buy Me Love,The Beatles,A Hard Day's Night,1964,Beatlemanía (63-65),132,0.689,0.468,0.906,0.273,128.9,80.1
+TB-07,And I Love Her,The Beatles,A Hard Day's Night,1964,Beatlemanía (63-65),150,0.481,,0.428,0.774,81.5,73.2
+TB-08,Help!,The Beatles,Help!,1965,Beatlemanía (63-65),139,0.875,0.524,0.761,0.134,148.8,89.7
+TB-09,Yesterday,The Beatles,Help!,1965,Beatlemanía (63-65),125,0.419,0.412,0.239,0.811,86.7,66.7
+TB-10,Ticket to Ride,The Beatles,Help!,1965,Beatlemanía (63-65),190,0.909,0.506,0.745,0.145,129.6,84.5
+TB-11,Drive My Car,The Beatles,Rubber Soul,1965,Transición Folk (65-66),148,0.856,0.592,0.733,0.195,136.0,76.4
+TB-12,Norwegian Wood,The Beatles,Rubber Soul,1965,Transición Folk (65-66),125,0.401,0.44,0.472,0.865,86.9,68.8
+TB-13,In My Life,The Beatles,Rubber Soul,1965,Transición Folk (65-66),147,0.344,0.489,0.334,0.783,91.0,66.9
+TB-14,Michelle,The Beatles,Rubber Soul,1965,Transición Folk (65-66),162,0.355,0.422,0.381,0.744,91.1,62.9
+TB-15,Eleanor Rigby,The Beatles,Revolver,1966,Transición Folk (65-66),126,0.325,0.474,0.298,0.764,86.5,66.7
+TB-16,Taxman,The Beatles,Revolver,1966,Transición Folk (65-66),159,0.93,0.559,0.752,0.226,134.7,85.4
+TB-17,Yellow Submarine,The Beatles,Revolver,1966,Transición Folk (65-66),158,0.714,0.53,0.96,0.27,131.2,76.3
+TB-18,Tomorrow Never Knows,The Beatles,Revolver,1966,Transición Folk (65-66),179,0.489,0.271,0.225,0.611,,59.6
+TB-19,Sgt. Pepper's Lonely Hearts Club Band,The Beatles,Sgt. Pepper's,1967,Psicodelia & Estudio (67-70),122,0.802,0.521,0.779,0.104,138.8,86.5
+TB-20,Lucy in the Sky with Diamonds,The Beatles,Sgt. Pepper's,1967,Psicodelia & Estudio (67-70),208,0.518,0.362,0.24,0.644,103.0,68.0
+TB-21,Getting Better,The Beatles,Sgt. Pepper's,1967,Psicodelia & Estudio (67-70),168,0.72,0.578,0.816,0.181,119.4,77.3
+TB-22,A Day in the Life,The Beatles,Sgt. Pepper's,1967,Psicodelia & Estudio (67-70),337,0.499,0.439,0.153,0.569,110.1,55.3
+TB-23,Strawberry Fields Forever,The Beatles,Magical Mystery Tour,1967,Psicodelia & Estudio (67-70),247,0.391,0.375,0.281,0.592,97.4,56.0
+TB-24,Penny Lane,The Beatles,Magical Mystery Tour,1967,Psicodelia & Estudio (67-70),180,0.73,0.55,0.87,0.236,125.4,79.1
+TB-25,All You Need Is Love,The Beatles,Magical Mystery Tour,1967,Psicodelia & Estudio (67-70),228,0.78,0.634,0.832,0.29,116.5,80.6
+TB-26,I Am the Walrus,The Beatles,Magical Mystery Tour,1967,Psicodelia & Estudio (67-70),275,0.386,0.377,0.205,0.556,99.2,55.9
+TB-27,Back in the U.S.S.R.,The Beatles,The Beatles (White Album),1968,Psicodelia & Estudio (67-70),163,0.757,0.528,0.78,0.16,125.5,81.3
+TB-28,"Ob-La-Di, Ob-La-Da",The Beatles,The Beatles (White Album),1968,Psicodelia & Estudio (67-70),189,0.692,0.562,0.678,0.141,119.3,76.8
+TB-29,While My Guitar Gently Weeps,The Beatles,The Beatles (White Album),1968,Psicodelia & Estudio (67-70),285,0.387,0.457,0.401,0.835,92.7,62.4
+TB-30,Blackbird,The Beatles,The Beatles (White Album),1968,Psicodelia & Estudio (67-70),138,0.339,0.404,0.295,0.736,,62.6
+TB-31,Helter Skelter,The Beatles,The Beatles (White Album),1968,Psicodelia & Estudio (67-70),269,0.849,0.484,0.777,0.15,238.0,77.6
+TB-32,Revolution 9,The Beatles,The Beatles (White Album),1968,Psicodelia & Estudio (67-70),502,0.534,0.321,0.259,0.564,102.4,51.4
+TB-33,Come Together,The Beatles,Abbey Road,1969,Psicodelia & Estudio (67-70),259,0.955,0.49,0.796,0.13,135.9,83.3
+TB-34,Something,The Beatles,Abbey Road,1969,Psicodelia & Estudio (67-70),182,0.403,0.382,0.16,0.925,93.8,67.9
+TB-35,Here Comes The Sun,The Beatles,Abbey Road,1969,Psicodelia & Estudio (67-70),185,0.715,0.559,0.765,0.193,133.9,99.4
+TB-36,Oh! Darling,The Beatles,Abbey Road,1969,Psicodelia & Estudio (67-70),207,0.824,0.516,0.713,0.106,143.8,78.0
+TB-37,Octopus's Garden,The Beatles,Abbey Road,1969,Psicodelia & Estudio (67-70),171,0.832,0.537,0.838,0.194,115.9,82.3
+TB-38,Let It Be,The Beatles,Let It Be,1970,Psicodelia & Estudio (67-70),243,0.251,0.433,0.413,0.74,96.6,60.8
+TB-39,Get Back,The Beatles,Let It Be,1970,Psicodelia & Estudio (67-70),189,0.847,0.597,0.702,0.146,137.8,79.2
+TB-40,Across the Universe,The Beatles,Let It Be,1970,Psicodelia & Estudio (67-70),228,0.398,,0.479,0.739,95.1,67.5
+AD-01,Reina Pepiada,Álvaro Díaz,Sencillos & Inicios,2016,Inicios & Hato Rey (15-19),214,0.824,0.848,0.521,0.128,92.2,88.6
+AD-02,Westside,Álvaro Díaz,San Juan Grand Prix,2016,Inicios & Hato Rey (15-19),198,0.821,0.694,0.519,0.203,116.4,85.7
+AD-03,Chinita Linda,Álvaro Díaz,San Juan Grand Prix,2016,Inicios & Hato Rey (15-19),185,0.797,0.799,0.515,0.145,114.1,85.0
+AD-04,Tortura China,Álvaro Díaz,Sencillos & Inicios,2018,Inicios & Hato Rey (15-19),206,0.813,0.808,0.444,0.036,,84.0
+AD-05,Groupie Love,Álvaro Díaz,Sencillos & Inicios,2019,Inicios & Hato Rey (15-19),192,0.779,0.829,0.536,0.052,116.1,79.1
+AD-06,Deporte Sangriento,Álvaro Díaz,Díaz Antes,2020,Díaz Antes (2020),176,0.86,0.851,0.429,0.122,138.7,83.0
+AD-07,OK,Álvaro Díaz,Díaz Antes,2020,Díaz Antes (2020),168,0.775,0.854,0.657,0.061,107.3,81.0
+AD-08,La Otra Ciudad,Álvaro Díaz,Díaz Antes,2020,Díaz Antes (2020),211,0.43,0.5,0.269,0.522,93.7,67.1
+AD-09,Lo Que Te Duele,Álvaro Díaz,Díaz Antes,2020,Díaz Antes (2020),195,0.432,0.49,0.212,0.642,109.5,69.6
+AD-10,Mantecado de Coco,Álvaro Díaz,Díaz Antes,2020,Díaz Antes (2020),184,0.724,0.912,0.586,0.035,101.9,81.0
+AD-11,Uwi,Álvaro Díaz,Díaz Antes,2020,Díaz Antes (2020),173,0.777,0.805,0.412,0.2,,77.9
+AD-12,Problemón,Álvaro Díaz,Felicilandia,2021,Felicilandia (2021),199,0.787,0.784,0.529,0.203,114.0,84.9
+AD-13,Llori Pari,Álvaro Díaz,Felicilandia,2021,Felicilandia (2021),215,0.832,0.836,0.616,0.178,102.7,80.8
+AD-14,Gatillera,Álvaro Díaz,Felicilandia,2021,Felicilandia (2021),177,0.893,0.82,0.543,0.085,141.3,85.0
+AD-15,Babysita </3,Álvaro Díaz,Felicilandia,2021,Felicilandia (2021),164,0.382,0.404,0.268,0.604,90.3,65.0
+AD-16,Lentito,Álvaro Díaz,Felicilandia,2021,Felicilandia (2021),188,0.836,0.854,0.525,0.058,102.4,85.2
+AD-17,Ramona Flowers,Álvaro Díaz,Felicilandia,2021,Felicilandia (2021),202,0.469,0.567,0.293,0.564,89.3,74.1
+AD-18,Brilloteo,Álvaro Díaz,Felicilandia,2021,Felicilandia (2021),179,0.752,0.871,0.56,0.141,102.8,84.1
+AD-19,18+1,Álvaro Díaz,Felicilandia,2021,Felicilandia (2021),182,0.412,0.531,0.282,0.617,108.6,72.3
+AD-20,Chicas de la Isla,Álvaro Díaz,Felicilandia,2021,Felicilandia (2021),191,0.695,0.821,0.632,0.087,102.9,84.3
+AD-21,Para Ya!,Álvaro Díaz,Felicilandia,2021,Felicilandia (2021),158,0.856,0.768,0.417,0.058,139.8,79.5
+AD-22,Close Friends,Álvaro Díaz,Felicilandia,2021,Felicilandia (2021),174,0.421,0.465,0.312,0.652,93.1,71.1
+AD-23,Og Black,Álvaro Díaz,Felicilandia,2021,Felicilandia (2021),166,0.864,0.82,0.469,0.04,137.2,87.7
+AD-24,BYAK,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),187,0.754,0.778,0.522,0.115,131.2,81.0
+AD-25,Quizás Sí Quizás No,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),204,0.475,0.513,0.39,0.589,79.7,74.1
+AD-26,PLN,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),169,0.8,0.848,0.361,0.062,143.7,82.9
+AD-27,GATITAS SANDUNGUERAS VOL.1,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),193,0.861,0.776,0.509,0.15,94.1,81.9
+AD-28,1000CANCIONES,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),218,0.379,0.473,0.343,0.789,85.7,67.4
+AD-29,Yoko,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),171,0.731,0.837,0.489,0.149,108.4,81.2
+AD-30,KAWA,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),162,0.77,0.72,0.399,0.086,134.1,81.9
+AD-31,Sin Poderes,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),178,0.404,0.473,0.327,0.664,93.5,66.2
+AD-32,Golden Gun,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),184,0.733,0.781,0.442,0.044,140.7,82.6
+AD-33,Majin Buu,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),156,0.847,0.797,0.536,0.02,224.0,81.0
+AD-34,A Mi Nombre,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),196,0.439,0.65,0.334,0.647,92.0,69.5
+AD-35,Te Vi En Mis Pesadillas,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),212,0.432,0.527,0.326,0.591,92.6,70.2
+AD-36,Fatalllll,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),175,0.771,0.88,0.363,0.172,134.4,83.4
+AD-37,Mami 100pre Sabe,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),52,0.307,,0.199,0.741,85.3,63.7
+AD-38,Reina de la Noche,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),199,0.755,0.886,0.462,0.085,109.1,81.7
+AD-39,Fatal Fantassy,Álvaro Díaz,SAYONARA,2024,SAYONARA (2024),186,0.953,0.858,0.475,0.059,147.2,88.1
+AD-40,Sola,Álvaro Díaz,Sencillos & Inicios,2019,Inicios & Hato Rey (15-19),190,0.351,0.481,0.265,0.609,95.6,71.5
